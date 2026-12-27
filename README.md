@@ -1,27 +1,17 @@
-<!-- # Hello, nerds 🤓 -->
- 
-HI there 👋 
+# Hi, I’m Nir Adler 👋
 
-I'm **Nir Adler**, developer and a maker, you can chat with me on any technical subject out there, and I’ll probably be interested.
+I’m a self-taught full-stack developer and maker. I build developer tools, work on cloud infrastructure, and occasionally give my software its own hardware.
 
-## ⚡️ Skills
+## What I’m building
 
-* JS development NodeJS / Express / React.
-* Databases, Sql and NoSql.
-* System design (manage high scale infrastructure while keeping cost, secuirty and efficiency)
-* Linux, Bash and command line tools.
-* Cloud, aws and gcloud, IaC tools like Serverless, Terraform and AWS CDK.
-* Security, specific in the web domain (vulnarbilities like sql injection,xss,Broken Authentication and Authrization), also working with security tools like zap proxy, nmap, and other tools you can find on kali linux.
+I built [ORC](https://github.com/niradler/orc) to run coding agents like Claude Code and Codex side by side. I can follow a conversation and review the Git diff right next to it.
 
-## 🔍 Where do you usually find me?
+Part of that setup fits in the palm of my hand. [ORC Buddy](https://github.com/niradler/orc-buddy) is a little ESP32 touchscreen that lets me read notifications and answer requests without switching windows.
 
-* ✍️ &nbsp;&nbsp; Writing [**Blog**](https://blog.niradler.com)
-* 💻 &nbsp;&nbsp; Developing [**Code**](https://github.com/niradler)
-* 🎮 &nbsp;&nbsp; Playing [**Games**](https://eu.shop.battle.net/en-gb/family/call-of-duty-mw)
+For working with APIs, I built [api-spec-cli](https://github.com/niradler/api-spec-cli). With `spec`, you can explore and call OpenAPI, GraphQL, and MCP services with one CLI.
 
-## 📬 Get in touch
+## Say hi
 
-* [**Twitter**](https://twitter.com/AdlerNir)
-* [**Linkedin**](https://www.linkedin.com/in/niradler)
-* <a href="mailto:github@niradler.com">**Email**</a>
+I write about my experiments on [Piece by Piece](https://blog.niradler.com). If you’re tinkering with connected devices, digging into web security, or trying to figure out why your cloud bill doubled, I’d love to hear from you.
 
+[Email](mailto:github@niradler.com) · [LinkedIn](https://www.linkedin.com/in/niradler) · [X](https://twitter.com/AdlerNir)
